@@ -1,0 +1,148 @@
+const products = [
+  {
+    id: 1,
+    category: "پیتزا",
+    title: "پیتزا پپرونی",
+    price: 289000,
+    image: "/foods/pitza1.png",
+  },
+  {
+    id: 2,
+    category: "پیتزا",
+    title: "پیتزا مخصوص",
+    price: 349000,
+    image: "/foods/pitza2.png",
+  },
+  {
+    id: 3,
+    category: "پیتزا",
+    title: "پیتزا مارگاریتا",
+    price: 269000,
+    image: "/foods/pitza3.png",
+  },
+  {
+    id: 4,
+    category: "پیتزا",
+    title: "پیتزا چهار فصل",
+    price: 329000,
+    image: "/foods/pitza4.png",
+  },
+
+  {
+    id: 5,
+    category: "برگر",
+    title: "برگر ویژه",
+    price: 259000,
+    image: "/foods/burgur1.png",
+  },
+  {
+    id: 6,
+    category: "برگر",
+    title: "دبل برگر",
+    price: 319000,
+    image: "/foods/burgur2.png",
+  },
+  {
+    id: 7,
+    category: "برگر",
+    title: "چیز برگر",
+    price: 279000,
+    image: "/foods/burgur3.png",
+  },
+  {
+    id: 8,
+    category: "برگر",
+    title: "چوریتسو برگر",
+    price: 359000,
+    image: "/foods/burgur4.png",
+  },
+
+  {
+    id: 9,
+    category: "نوشیدنی",
+    title: "موهیتو",
+    price: 89000,
+    image: "/foods/drink1.png",
+  },
+  {
+    id: 10,
+    category: "نوشیدنی",
+    title: "لیموناد",
+    price: 79000,
+    image: "/foods/drink2.png",
+  },
+  {
+    id: 11,
+    category: "نوشیدنی",
+    title: "آیس کافی",
+    price: 119000,
+    image: "/foods/drink3.png",
+  },
+  {
+    id: 12,
+    category: "نوشیدنی",
+    title: "شیک شکلات",
+    price: 149000,
+    image: "/foods/drink4.png",
+  },
+
+  {
+    id: 13,
+    category: "سالاد",
+    title: "سالاد سزار",
+    price: 149000,
+    image: "/foods/salad1.png",
+  },
+  {
+    id: 14,
+    category: "سالاد",
+    title: "سالاد یونانی",
+    price: 139000,
+    image: "/foods/salad2.png",
+  },
+  {
+    id: 15,
+    category: "سالاد",
+    title: "سالاد فصل",
+    price: 99000,
+    image: "/foods/salad3.png",
+  },
+  {
+    id: 16,
+    category: "سالاد",
+    title: "سالاد آووکادو",
+    price: 179000,
+    image: "/foods/salad4.png",
+  },
+
+  {
+    id: 17,
+    category: "دسر",
+    title: "چیزکیک شکلاتی",
+    price: 119000,
+    image: "/foods/dessert1.png",
+  },
+  {
+    id: 18,
+    category: "دسر",
+    title: "براونی شکلاتی",
+    price: 99000,
+    image: "/foods/dessert2.png",
+  },
+  {
+    id: 19,
+    category: "دسر",
+    title: "تیرامیسو",
+    price: 129000,
+    image: "/foods/dessert3.png",
+  },
+  {
+    id: 20,
+    category: "دسر",
+    title: "وافل بستنی",
+    price: 159000,
+    image: "/foods/dessert4.png",
+  },
+];
+
+export default products;

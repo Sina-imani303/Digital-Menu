@@ -1,0 +1,25 @@
+{
+  "name": "Ayada restaurant",
+   "short_name":"Ayada",
+   "start_url":"/",
+   "scope":".",
+   "dsiplay":"standalone",
+     "dir":"rtl",
+    "lang":"fa",
+    "background_color":"#f59e0b",
+    "theme_color":"#f59e0b ",
+     "icons":[
+        {
+         "src" :"img/logo1.png",
+         "size" :"48×48",
+          "type":"image/png"
+          },
+        {
+         "src" :"img/logo1.png",
+         "size" :"72×72",
+          "type":"image/png"
+          }
+      
+
+        ]
+}
