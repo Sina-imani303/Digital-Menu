@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 import App from "./App.jsx";
 import { BrowserRouter } from "react-router-dom";
-import CartProviser from "./context/CartProvider.jsx";
+import CartProvider from "./context/cartProvider.jsx";
 import Lenis from "lenis";
 const lenis = new Lenis({
   duration: 1.9,
