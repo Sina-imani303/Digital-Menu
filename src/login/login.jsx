@@ -51,7 +51,7 @@ export default function Login() {
           z-10
           w-full
           max-w-md
-          rounded-[32px]
+          rounded-4xl
           border
           border-[#C89B63]/20
           bg-white/5
